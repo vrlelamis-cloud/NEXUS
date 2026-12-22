@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXUS</string>
+    <string name="tagline">Deviens autonome. Pour de vrai.</string>
+    <string name="start_diagnostic">Commencer le diagnostic</string>
+    <string name="welcome_text">En 6 minutes, on identifie précisément ce qui te bloque pour devenir autonome — et tu repars avec tes 3 leviers prioritaires.</string>
+    <string name="footnote">Aucune donnée sensible n’est partagée. Tout reste sur ton appareil au début.</string>
+    <string name="your_autonomy">Ton autonomie</string>
+    <string name="priority_levers">Tes 3 leviers prioritaires</string>
+    <string name="housing">Logement</string>
+    <string name="income">Revenus</string>
+    <string name="network">Réseau</string>
+    <string name="action_capacity">Action</string>
+    <string name="cohabitation">Cohabitation</string>
+    <string name="side_income">Revenus complémentaires</string>
+    <string name="your_avatar">Ton avatar</string>
+    <string name="change_photo">Changer la photo de base</string>
+</resources>
